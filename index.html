@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a1b">
+  <meta name="description" content="Muzammil Shaikh portfolio loading screen">
+  <title>Muzammil Shaikh | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="loader" id="loader">
+    <div class="image-layer" aria-hidden="true"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="blueprint" aria-hidden="true">
+      <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+      <span class="back-gear gear-left"></span><span class="back-gear gear-right"></span>
+      <span class="back-gear gear-low"></span>
+      <i class="cross cross-a"></i><i class="cross cross-b"></i>
+    </div>
+    <header><span>MS / PERSONAL SYSTEM</span><span>INSTRUMENT 001 <i></i></span></header>
+    <section class="center" aria-label="Portfolio initialization">
+      <div class="gear-frame" id="gear"><img src="assets/gear-reference.png" alt="Antique brass clockwork gear" draggable="false"></div>
+      <div class="action-slot">
+        <button id="start" type="button">PRESS TO BEGIN <span>↗</span></button>
+        <h1 id="name">Muzammil Shaikh</h1>
+      </div>
+    </section>
+    <section class="progress" aria-live="polite">
+      <div class="readout"><span id="label">AWAITING INPUT</span><span id="percent">00%</span></div>
+      <div class="track"><div id="fill"></div><i></i></div>
+      <footer><span id="status">PORTFOLIO INITIALIZATION</span><span>PERSONAL SYSTEM / 001</span></footer>
+    </section>
+  </main>
+  <main class="portfolio" id="portfolio" aria-hidden="true">
+    <nav class="portfolio-nav"><a class="brand" href="#home">MS<span> / 001</span></a><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#terminal">TERMINAL</a><a class="contact-link" href="mailto:mdmuzammilshaikh12@gmail.com">CONTACT ↗</a></nav>
+    <section class="hero" id="home">
+      <div class="hero-copy"><span class="eyebrow"><i></i> SOFTWARE DEVELOPER / COMPUTER ENGINEER</span><p class="intro-line">DESIGNING & BUILDING<br>THE DIGITAL MECHANISM.</p><h2>Muzammil<br><em>Shaikh</em></h2><p class="hero-note">Thoughtful interfaces. Reliable systems.<br>Practical solutions that move ideas forward.</p><a class="explore" href="#about">EXPLORE THE BLUEPRINT <span>↓</span></a></div>
+      <div class="hero-art" aria-label="Clockwork portfolio instrument"><div class="hero-ring ring-a"></div><div class="hero-ring ring-b"></div><div class="hero-gear"><img src="assets/gear-reference.png" alt="Brass clockwork mechanism"></div><span class="orbit-label label-top">IDEA / 001</span><span class="orbit-label label-bottom">ENGINEERING IN MOTION</span><span class="hero-cross">+</span></div>
+      <span class="side-index">PORTFOLIO / 2026 — PRESENT</span>
+    </section>
+    <section class="about-section" id="about"><div class="section-head"><span>01 / OPERATOR PROFILE</span><span>ABOUT THE ENGINEER</span></div><div class="about-layout"><div class="about-stamp">MS<br><small>EST. 2004</small></div><div><h3>Curious by nature.<br><em>MODULE</em></h3><p>I am a Computer Engineering graduate with a strong interest in software development and building web applications. I have hands-on experience with technologies like React.js, Next.js, TypeScript, Node.js and Express.js, along with databases such as PostgreSQL and MongoDB. Through my projects, I have gained practical experience in developing user interfaces, building APIs, implementing authentication and integrating third-party services. I enjoy solving problems, exploring new technologies and building practical solutions.</p><a class="mail" href="mailto:mdmuzammilshaikh12@gmail.com">mdmuzammilshaikh12@gmail.com ↗</a></div></div></section>
+    <section class="skills-section" id="skills"><div class="section-head"><span>02 / TECHNICAL SKILLS</span><span>INTERACTIVE SYSTEM MAP / ONLINE</span></div><h3 class="architecture-title">System Architecture <em>MODULE</em></h3><div class="system-toolbar"><span><i></i> INTERACTIVE MODE: ON</span><button id="simulateFlow">▶ &nbsp; PLAY SIMULATION</button><button id="resetFlow">↻ &nbsp; RESET FLOW</button><span class="flow-status">DATA FLOW: <b id="flowState">ACTIVE</b></span></div><div class="architecture-board"><svg class="flow-lines" viewBox="0 0 1200 540" preserveAspectRatio="none" aria-hidden="true"><path class="route route-ui" d="M180 115V70H1020V115"/><path class="route route-api" d="M400 260H500M700 260H800"/><path class="route route-data" d="M700 350H800"/><path class="flow-pulse route-ui" d="M180 115V70H1020V115"/><path class="flow-pulse route-api" d="M400 260H500M700 260H800"/><path class="flow-pulse route-data" d="M700 350H800"/></svg><article class="system-station frontend-station"><header><span class="station-icon">▦</span><div><h4>FRONTEND // UI</h4><small>Interface workstation / screen playground</small></div><i class="station-led"></i></header><div class="station-body"><button class="tech-node selected js-node" data-skill="JavaScript" data-index="01" data-description="Interactive logic and expressive experiences."><b class="node-icon">JS</b><span><strong>JAVASCRIPT</strong><small>UI RESPONSIVENESS</small></span><em>RUN</em><input class="decorative-slider" type="range" min="0" max="100" value="60" aria-label="JavaScript UI responsiveness"></button><div class="tech-node react-node" role="button" tabindex="0" data-skill="React.js" data-index="02" data-description="Reusable components for thoughtful interfaces."><b class="node-icon react-icon">✳</b><span><strong>REACT.JS</strong><small>COMPONENT SYSTEM</small></span><em>THEME</em><button id="themeToggle" class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Toggle interface theme"><i></i></button><div class="theme-readout"><strong>INTERFACE THEME</strong><small id="themeReadout">NIGHT / BRASS</small></div></div><div class="tech-ticker" aria-label="Frontend technologies"><div><span>JAVASCRIPT</span><b>?</b><span>REACT.JS</span><b>?</b><span>UI SYSTEMS</span><b>?</b><span>COMPONENTS</span><b>?</b></div></div></div><div class="station-meter"><span>RENDER LOAD</span><i><b></b></i><span>OPTIMIZED</span></div></article><article class="system-station backend-station"><header><span class="station-icon">⚙</span><div><h4>BACKEND // API</h4><small>Processing station / pipework router</small></div><i class="station-led"></i></header><div class="station-body"><div class="tech-node api-node" tabindex="0" role="group" data-skill="Node.js" data-index="03" data-description="Server-side runtime and application logic."><b class="node-icon node-green">⬢</b><span><strong>NODE.JS</strong><small>RUNTIME ENGINE</small></span><em>LIVE PING</em><button id="apiCall" type="button" class="api-call">PING API</button><span class="latency-readout" id="latencyReadout" data-grade="idle">LATENCY �</span></div><div class="tech-node endpoint-node" role="button" tabindex="0" data-skill="Express.js" data-index="04" data-description="Lean APIs and service architecture."><b class="node-icon node-orange">EX</b><span><strong>EXPRESS.JS</strong><small>API ROUTER</small></span><em>ROUTE</em><div class="endpoint-detail"><code>GET /api/contact</code><button id="contactRequest" type="button">SEND REQUEST</button><strong id="contactStatus">READY</strong></div></div></div><div class="station-meter"><span>API LATENCY</span><i><b></b></i><span>LOW</span></div></article><article class="system-station data-station"><header><span class="station-icon">▤</span><div><h4>DATA // STORAGE</h4><small>Persistence vault and query station</small></div><i class="station-led"></i></header><div class="station-body"><button class="tech-node" data-skill="PostgreSQL" data-index="05" data-description="Relational data with dependable structure."><b class="node-icon node-blue">▤</b><span><strong>POSTGRESQL</strong><small>RELATIONAL STORE</small></span><em>QUERY</em><div class="db-detail"><span>DB STATUS</span><b class="db-ready">? READY</b></div></button><button class="tech-node" data-skill="MongoDB" data-index="06" data-description="Flexible documents for evolving products."><b class="node-icon node-green">❋</b><span><strong>MONGODB</strong><small>DOCUMENT STORE</small></span><em>DOCS</em><div class="db-detail performance high"><span>PERFORMANCE</span><i><b style="width:88%"></b></i></div></button><button class="tech-node" data-skill="Prisma" data-index="07" data-description="Type-safe data access and schema workflows."><b class="node-icon node-violet">◈</b><span><strong>PRISMA</strong><small>DATA TOOLKIT</small></span><em>SCHEMA</em><div class="db-detail performance low"><span>PERFORMANCE</span><i><b style="width:24%"></b></i></div></button><button class="tech-node" data-skill="Supabase" data-index="08" data-description="Backend services and connected applications."><b class="node-icon node-mint">ϟ</b><span><strong>SUPABASE</strong><small>BACKEND PLATFORM</small></span><em>SYNC</em><div class="db-detail performance medium"><span>PERFORMANCE</span><i><b style="width:57%"></b></i></div></button></div></article></div><div class="inspector-bar"><span class="inspector-mark">⌘</span><span>SELECTED MODULE</span><strong id="skillName">JavaScript</strong><span class="inspector-divider"></span><span id="skillDescription">Interactive logic and expressive experiences.</span><span class="inspector-online"><i></i> COMPONENT ONLINE</span></div><div class="architecture-footer"><span>SYS_METRIC // SYSTEM HEALTH: <b>100% READY</b></span><span>↔ &nbsp; DATA PACKETS TRANSMITTED</span><span id="selectionHint">SELECT A MODULE</span></div></div></section>
+    <section class="terminal-section" id="terminal">
+      <div class="section-head"><span>03 / INTERACTIVE CONSOLE</span><span>MECHANIZED CLI / READY</span></div>
+      <div class="terminal-shell">
+        <div class="terminal-toolbar"><span class="terminal-mode"><i></i> INTERACTIVE TERMINAL // PLAYGROUND</span><span class="terminal-toolbar-spacer"></span><button type="button" id="terminalRun">RUN SIMULATION &#9654;</button><button type="button" id="terminalReset">RESET CONSOLE &#8635;</button></div>
+        <div class="terminal-chassis">
+          <aside class="terminal-deck">
+            <span class="terminal-kicker">QUICK COMMANDS</span>
+            <button type="button" class="terminal-command active" data-command="whoami">[ WHOAMI ]</button>
+            <button type="button" class="terminal-command" data-command="skills">[ SKILLS ]</button>
+            <button type="button" class="terminal-command" data-command="projects">[ PROJECTS ]</button>
+            <button type="button" class="terminal-command" data-command="contact">[ CONTACT ]</button>
+            <button type="button" class="terminal-command" data-command="system_check">[ SYSTEM_CHECK ]</button>
+            <div class="terminal-deck-label">COMMAND DECK // QUICK ACCESS</div>
+            
+            
+            
+            
+            <div class="terminal-deck-status"><span>SYS_OK <i></i></span><span>ONLINE <i></i></span><span>EXECUTE <i></i></span></div>
+          </aside>
+          <div class="terminal-screen" aria-live="polite">
+            <div class="terminal-history" id="terminalHistory"><div class="terminal-prompt"><b>muzammil@dev-sys:~ $</b> system_init --verbose</div><div class="terminal-output boot-output"><strong>SYSTEM READY // INTERACTIVE TERMINAL v1.0</strong><span>Type a command or click buttons on the left deck...</span></div></div>
+            <form class="terminal-input-row" id="terminalForm"><label for="terminalInput">muzammil@dev-sys:~ $</label><input id="terminalInput" type="text" autocomplete="off" spellcheck="false" aria-label="Enter terminal command"><button type="submit">[ RUN COMMAND ? ]</button></form>
+            <span class="terminal-gear-mark" aria-hidden="true">?</span>
+          </div>
+        </div>
+        <div class="terminal-footer"><span>CONSOLE FEEDBACK: <b id="terminalFeedback">READY</b></span><span>CLICK ANY COMMAND TO EXECUTE / ENTER TEXT ABOVE</span></div>
+      </div>
+    </section>
+    <footer class="portfolio-footer"><span>MUZAMMIL SHAIKH / SOFTWARE DEVELOPER</span><a href="mailto:mdmuzammilshaikh12@gmail.com">LET'S BUILD SOMETHING ↗</a><span>© MS / 001</span></footer>
+  </main>
+  <script src="js/loader.js" defer></script>
+</body>
+</html>
